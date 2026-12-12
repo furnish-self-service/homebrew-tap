@@ -1,6 +1,6 @@
 cask "furnish" do
-  version "0.3.0"
-  sha256 "43301934260583ece9e69586082ab48d74028b2cc5ae0f997ee36f9460086640"
+  version "0.4.0"
+  sha256 "c719ad87ab0904daff1520f150f4031cf2739a325c729258456b60bbca5c5847"
 
   url "https://github.com/furnish-self-service/furnish/releases/download/v#{version}/furnish_#{version}_arm64.dmg"
   name "furnish"
